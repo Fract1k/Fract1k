@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.jpg" width="760" alt="Nislor" />
-  <br /><br />
-  <img src="./assets/header.svg" width="760" alt="NISLOR" />
+  <img src="./assets/banner.svg" width="760" alt="NISLOR" />
 </div>
 
 <br />
