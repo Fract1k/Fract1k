@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/banner.png" width="760" alt="Fract1k" />
+  <img src="./assets/banner.jpg" width="760" alt="Nislor" />
   <br /><br />
-  <img src="./assets/header.svg" width="760" alt="FRACT1K — Nislor" />
+  <img src="./assets/header.svg" width="760" alt="NISLOR" />
 </div>
 
 <br />
@@ -39,5 +39,5 @@
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg" width="760" alt="Тишина в коде · Контроль в деталях" />
+  <img src="./assets/footer.svg" width="760" alt="Бесконечное ничто" />
 </div>
